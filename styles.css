@@ -85,3 +85,240 @@ footer {
   padding: 15px;
   margin-top: 40px;
 }
+
+/* Delivery Time Calculator Styles */
+.calculator-section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.calculator-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.calculator-container h3 {
+  color: #003366;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #333;
+  font-weight: bold;
+}
+
+.form-group select,
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.form-group select:focus,
+.form-group input:focus {
+  outline: none;
+  border-color: #0055a5;
+}
+
+.calculate-btn {
+  width: 100%;
+  background: #0055a5;
+  color: #fff;
+  padding: 15px;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 10px;
+}
+
+.calculate-btn:hover {
+  background: #003366;
+}
+
+.results-container {
+  margin-top: 40px;
+  padding: 30px;
+  background: #f0f8ff;
+  border-radius: 10px;
+  border: 2px solid #0055a5;
+}
+
+.results-container h3 {
+  color: #003366;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.result-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.result-item:last-child {
+  border-bottom: none;
+}
+
+.result-label {
+  font-weight: bold;
+  color: #555;
+}
+
+.result-value {
+  color: #333;
+  text-align: right;
+}
+
+.result-value.highlight {
+  color: #0055a5;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Progress Bar Styles */
+.progress-bar-container {
+  margin: 30px 0;
+}
+
+.progress-label {
+  font-weight: bold;
+  color: #003366;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 30px;
+  background: #e0e0e0;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0055a5, #00aaff);
+  border-radius: 15px;
+  transition: width 1s ease-in-out;
+  position: relative;
+}
+
+.progress-fill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.progress-text {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #666;
+}
+
+/* Countdown Styles */
+.countdown-container {
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.countdown-container h4 {
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.countdown-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.countdown-number {
+  font-size: 48px;
+  font-weight: bold;
+  color: #0055a5;
+  line-height: 1;
+  min-width: 80px;
+  display: block;
+}
+
+.countdown-label {
+  font-size: 14px;
+  color: #666;
+  margin-top: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .calculator-container {
+    padding: 20px;
+  }
+  
+  .countdown {
+    gap: 15px;
+  }
+  
+  .countdown-number {
+    font-size: 36px;
+    min-width: 60px;
+  }
+  
+  .progress-text {
+    font-size: 12px;
+  }
+  
+  .result-item {
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .result-value {
+    text-align: left;
+  }
+}
