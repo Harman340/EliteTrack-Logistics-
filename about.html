@@ -1,33 +1,266 @@
-
-<!-- about.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about EliteTrack Logistics - Our mission, values, and commitment to excellence in global logistics">
   <title>About Us - EliteTrack Logistics</title>
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <header>
-    <h1>About Us</h1>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="services.html">Services</a>
-      <a href="track.html">Track Shipment</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+    <div class="container">
+      <div class="logo">
+        <h1>EliteTrack Logistics</h1>
+        <p class="tagline">Delivering Excellence Worldwide</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="tracking.html">Track Shipment</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      </nav>
+    </div>
   </header>
 
-  <section>
-    <h2>Our Story</h2>
-    <p>EliteTrack Logistics has been serving clients globally for over a decade with dependable freight, courier, and supply chain management solutions.</p>
-  </section>
+  <main>
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h2>About EliteTrack Logistics</h2>
+        <p>Building Bridges Across Continents</p>
+      </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="content-section">
+      <div class="container">
+        <div class="two-column">
+          <div class="column">
+            <h2>Our Story</h2>
+            <p>Founded in 2014, EliteTrack Logistics emerged from a simple vision: to revolutionize the logistics industry by combining cutting-edge technology with unwavering commitment to customer service.</p>
+            <p>What started as a small freight forwarding operation has grown into a global logistics powerhouse, serving over 10,000 clients across 190 countries. Our journey has been marked by continuous innovation, strategic partnerships, and an relentless focus on exceeding customer expectations.</p>
+            <p>Today, we handle over 50,000 shipments daily, ranging from small parcels to large-scale industrial freight, all while maintaining our core values of reliability, transparency, and excellence.</p>
+          </div>
+          <div class="column">
+            <div class="info-box">
+              <h3>Quick Facts</h3>
+              <ul class="facts-list">
+                <li><strong>Founded:</strong> 2014</li>
+                <li><strong>Headquarters:</strong> New York, NY</li>
+                <li><strong>Global Offices:</strong> 45+ locations</li>
+                <li><strong>Employees:</strong> 5,000+ worldwide</li>
+                <li><strong>Daily Shipments:</strong> 50,000+</li>
+                <li><strong>Countries Served:</strong> 190+</li>
+                <li><strong>Fleet Size:</strong> 2,000+ vehicles</li>
+                <li><strong>Warehouse Space:</strong> 10M+ sq ft</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="mission-vision">
+      <div class="container">
+        <div class="cards-grid">
+          <div class="card">
+            <h3>🎯 Our Mission</h3>
+            <p>To provide world-class logistics solutions that empower businesses to thrive in the global marketplace. We strive to deliver excellence through innovation, reliability, and personalized service that exceeds expectations at every touchpoint.</p>
+          </div>
+          <div class="card">
+            <h3>👁️ Our Vision</h3>
+            <p>To become the world's most trusted and innovative logistics partner, setting new standards for efficiency, sustainability, and customer satisfaction in the global supply chain industry.</p>
+          </div>
+          <div class="card">
+            <h3>💡 Our Values</h3>
+            <ul class="values-list">
+              <li>Integrity in all operations</li>
+              <li>Customer-centric approach</li>
+              <li>Continuous innovation</li>
+              <li>Sustainable practices</li>
+              <li>Employee empowerment</li>
+              <li>Global collaboration</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose">
+      <div class="container">
+        <h2>Why Businesses Choose EliteTrack</h2>
+        <div class="reasons-grid">
+          <div class="reason-item">
+            <div class="reason-icon">🏆</div>
+            <h3>Industry Expertise</h3>
+            <p>Over a decade of experience in international logistics with deep industry knowledge across multiple sectors including e-commerce, manufacturing, healthcare, and technology.</p>
+          </div>
+          <div class="reason-item">
+            <div class="reason-icon">🔧</div>
+            <h3>Advanced Technology</h3>
+            <p>State-of-the-art tracking systems, automated warehouses, and AI-powered route optimization ensure maximum efficiency and transparency.</p>
+          </div>
+          <div class="reason-item">
+            <div class="reason-icon">🤝</div>
+            <h3>Strategic Partnerships</h3>
+            <p>Established relationships with leading carriers, customs brokers, and logistics providers worldwide guarantee seamless service delivery.</p>
+          </div>
+          <div class="reason-item">
+            <div class="reason-icon">🌱</div>
+            <h3>Sustainability Focus</h3>
+            <p>Committed to reducing carbon footprint through eco-friendly vehicles, optimized routing, and sustainable packaging solutions.</p>
+          </div>
+          <div class="reason-item">
+            <div class="reason-icon">💬</div>
+            <h3>24/7 Support</h3>
+            <p>Round-the-clock customer service team available via phone, email, and live chat to address any concerns or questions immediately.</p>
+          </div>
+          <div class="reason-item">
+            <div class="reason-icon">📊</div>
+            <h3>Custom Solutions</h3>
+            <p>Tailored logistics strategies designed to meet your unique business requirements, from small startups to large enterprises.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team">
+      <div class="container">
+        <h2>Leadership Team</h2>
+        <p class="section-intro">Meet the experts driving EliteTrack's success</p>
+        <div class="team-grid">
+          <div class="team-member">
+            <div class="member-photo">👨‍💼</div>
+            <h3>John Anderson</h3>
+            <p class="member-title">Chief Executive Officer</p>
+            <p class="member-bio">20+ years of experience in global logistics and supply chain management.</p>
+          </div>
+          <div class="team-member">
+            <div class="member-photo">👩‍💼</div>
+            <h3>Sarah Mitchell</h3>
+            <p class="member-title">Chief Operations Officer</p>
+            <p class="member-bio">Expert in operational excellence and process optimization with Fortune 500 background.</p>
+          </div>
+          <div class="team-member">
+            <div class="member-photo">👨‍💻</div>
+            <h3>David Kim</h3>
+            <p class="member-title">Chief Technology Officer</p>
+            <p class="member-bio">Pioneer in logistics technology and automation solutions.</p>
+          </div>
+          <div class="team-member">
+            <div class="member-photo">👩‍💼</div>
+            <h3>Maria Rodriguez</h3>
+            <p class="member-title">Chief Customer Officer</p>
+            <p class="member-bio">Dedicated to delivering exceptional customer experiences and building long-term partnerships.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Awards -->
+    <section class="certifications">
+      <div class="container">
+        <h2>Certifications & Achievements</h2>
+        <div class="cert-grid">
+          <div class="cert-item">
+            <div class="cert-badge">🏅</div>
+            <h4>ISO 9001:2015</h4>
+            <p>Quality Management</p>
+          </div>
+          <div class="cert-item">
+            <div class="cert-badge">🏅</div>
+            <h4>ISO 14001</h4>
+            <p>Environmental Management</p>
+          </div>
+          <div class="cert-item">
+            <div class="cert-badge">🏅</div>
+            <h4>C-TPAT Certified</h4>
+            <p>Security Standards</p>
+          </div>
+          <div class="cert-item">
+            <div class="cert-badge">🏅</div>
+            <h4>IATA Certified</h4>
+            <p>Air Cargo Agent</p>
+          </div>
+          <div class="cert-item">
+            <div class="cert-badge">🏆</div>
+            <h4>Best Logistics Provider</h4>
+            <p>2023 Industry Award</p>
+          </div>
+          <div class="cert-item">
+            <div class="cert-badge">🏆</div>
+            <h4>Innovation Excellence</h4>
+            <p>2024 Technology Award</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+      <div class="container">
+        <h2>Join Thousands of Satisfied Clients</h2>
+        <p>Experience the EliteTrack difference today</p>
+        <a href="contact.html" class="btn btn-primary btn-large">Get in Touch</a>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <p>&copy; 2025 EliteTrack Logistics. All rights reserved.</p>
+    <div class="container footer-content">
+      <div class="footer-section">
+        <h3>EliteTrack Logistics</h3>
+        <p>Your trusted partner for global shipping and logistics solutions since 2014.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="LinkedIn">💼</a>
+          <a href="#" aria-label="Instagram">📷</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="tracking.html">Track Shipment</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">International Freight</a></li>
+          <li><a href="services.html">Express Courier</a></li>
+          <li><a href="services.html">Warehousing</a></li>
+          <li><a href="services.html">Customs Clearance</a></li>
+          <li><a href="services.html">Last Mile Delivery</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contact Info</h4>
+        <ul>
+          <li>📞 +1 (800) 123-4567</li>
+          <li>📧 info@elitetrack.com</li>
+          <li>📍 123 Logistics Blvd<br>New York, NY 10001</li>
+          <li>🕐 24/7 Support Available</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 EliteTrack Logistics. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+    </div>
   </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
-
