@@ -1,49 +1,233 @@
-<!-- index.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>EliteTrack Logistics</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EliteTrack Logistics - Your reliable partner for fast, secure, and affordable logistics services worldwide.">
+  <title>EliteTrack Logistics - Global Shipping & Logistics Solutions</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header>
-    <h1>EliteTrack Logistics</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+  <header class="header">
+    <div class="container">
+      <div class="nav-wrapper">
+        <div class="logo">
+          <h1>EliteTrack<span class="logo-accent">Logistics</span></h1>
+        </div>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link active">Home</a></li>
+            <li><a href="about.html" class="nav-link">About Us</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="track.html" class="nav-link">Track Shipment</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
   </header>
 
   <main>
     <section class="hero">
-      <h2>Your Reliable Logistics Partner</h2>
-      <p>Fast, secure, and affordable logistics services worldwide.</p>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h2 class="hero-title">Your Reliable Logistics Partner</h2>
+        <p class="hero-subtitle">Fast, secure, and affordable logistics services connecting businesses worldwide with cutting-edge technology and unmatched reliability.</p>
+        <div class="hero-buttons">
+          <a href="services.html" class="btn btn-primary">Explore Services</a>
+          <a href="track.html" class="btn btn-secondary">Track Shipment</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">50K+</span>
+            <span class="stat-label">Deliveries</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">120+</span>
+            <span class="stat-label">Countries</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">98%</span>
+            <span class="stat-label">On-Time Rate</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section class="highlights">
-      <div class="card">
-        <h3>Fast Delivery</h3>
-        <p>We ensure quick and safe delivery of goods.</p>
+    <section class="features">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Why Choose EliteTrack?</h2>
+          <p class="section-subtitle">We deliver excellence in every shipment with our comprehensive logistics solutions</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🚀</div>
+            <h3>Fast Delivery</h3>
+            <p>Express shipping options ensure your goods arrive quickly and safely, with real-time tracking every step of the way.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🌍</div>
+            <h3>Global Reach</h3>
+            <p>Operating across 120+ countries with trusted partners, we connect your business to the world seamlessly.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3>Secure Handling</h3>
+            <p>Advanced security protocols and insurance coverage protect your valuable cargo throughout the journey.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">💰</div>
+            <h3>Competitive Pricing</h3>
+            <p>Transparent pricing with no hidden fees. Get the best value for your logistics investment.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3>Real-Time Tracking</h3>
+            <p>Monitor your shipments 24/7 with our advanced tracking system and receive instant notifications.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🎯</div>
+            <h3>Dedicated Support</h3>
+            <p>Our expert team is available around the clock to assist you with any logistics challenges.</p>
+          </div>
+        </div>
       </div>
-      <div class="card">
-        <h3>Global Reach</h3>
-        <p>EliteTrack operates across the globe with top partners.</p>
+    </section>
+
+    <section class="services-preview">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Our Services</h2>
+          <p class="section-subtitle">Comprehensive logistics solutions tailored to your business needs</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-number">01</div>
+            <h3>International Freight</h3>
+            <p>Air, sea, and land freight solutions for businesses of all sizes with customs clearance support.</p>
+            <a href="services.html" class="service-link">Learn More →</a>
+          </div>
+          <div class="service-card">
+            <div class="service-number">02</div>
+            <h3>Express Courier</h3>
+            <p>Same-day and next-day delivery options for urgent shipments with guaranteed delivery times.</p>
+            <a href="services.html" class="service-link">Learn More →</a>
+          </div>
+          <div class="service-card">
+            <div class="service-number">03</div>
+            <h3>Warehousing</h3>
+            <p>State-of-the-art storage facilities with inventory management and distribution services.</p>
+            <a href="services.html" class="service-link">Learn More →</a>
+          </div>
+          <div class="service-card">
+            <div class="service-number">04</div>
+            <h3>Supply Chain</h3>
+            <p>End-to-end supply chain management solutions optimized for efficiency and cost savings.</p>
+            <a href="services.html" class="service-link">Learn More →</a>
+          </div>
+        </div>
       </div>
-      <div class="card">
-        <h3>Trusted by Clients</h3>
-        <p>Our clients trust us for consistent quality and efficiency.</p>
+    </section>
+
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">What Our Clients Say</h2>
+          <p class="section-subtitle">Trusted by businesses worldwide for reliable logistics solutions</p>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-rating">★★★★★</div>
+            <p class="testimonial-text">"EliteTrack has transformed our supply chain operations. Their reliability and customer service are unmatched in the industry."</p>
+            <div class="testimonial-author">
+              <strong>Sarah Johnson</strong>
+              <span>CEO, TechCorp International</span>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-rating">★★★★★</div>
+            <p class="testimonial-text">"We've been using EliteTrack for 5 years. Their tracking system and on-time delivery rate have significantly improved our customer satisfaction."</p>
+            <div class="testimonial-author">
+              <strong>Michael Chen</strong>
+              <span>Operations Manager, Global Retail Co.</span>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-rating">★★★★★</div>
+            <p class="testimonial-text">"The best logistics partner we've ever worked with. Professional, efficient, and always going the extra mile for their clients."</p>
+            <div class="testimonial-author">
+              <strong>Emma Williams</strong>
+              <span>Founder, E-Commerce Solutions</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-content">
+          <h2>Ready to Streamline Your Logistics?</h2>
+          <p>Join thousands of businesses that trust EliteTrack for their shipping needs</p>
+          <div class="cta-buttons">
+            <a href="contact.html" class="btn btn-primary">Get Started</a>
+            <a href="about.html" class="btn btn-outline">Learn More</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2025 EliteTrack Logistics. All rights reserved.</p>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <h3>EliteTrack Logistics</h3>
+          <p>Your trusted partner for global logistics solutions. Fast, secure, and reliable shipping services worldwide.</p>
+        </div>
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="track.html">Track Shipment</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">International Freight</a></li>
+            <li><a href="services.html">Express Courier</a></li>
+            <li><a href="services.html">Warehousing</a></li>
+            <li><a href="services.html">Supply Chain</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Contact</h4>
+          <ul>
+            <li>Email: info@elitetrack.com</li>
+            <li>Phone: +1 (555) 123-4567</li>
+            <li>24/7 Support Available</li>
+            <li><a href="contact.html">Contact Form</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 EliteTrack Logistics. All rights reserved.</p>
+      </div>
+    </div>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
